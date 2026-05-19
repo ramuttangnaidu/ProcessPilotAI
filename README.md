@@ -95,14 +95,7 @@ You need Node.js and an active Google Gemini API Key.
 
 ---
 
-## 🌎 Live Deployment
 
-The project is continuously deployed and hosted on Vercel. 
-You can access the live production environment here:
-
-👉 **[process-pilot-ai.vercel.app](https://process-pilot-ai.vercel.app/)**
-
----
 
 <div align="center">
   <i>Designed and developed for seamless enterprise operations.</i>
